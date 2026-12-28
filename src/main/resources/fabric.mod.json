@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shortsframe",
+  "version": "1.0.0",
+  "name": "Shorts Frame",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.shortsframe.ShortsFrameClient"] },
+  "depends": { "minecraft": "1.21.10", "fabricloader": ">=0.17.0", "fabric-api": "*", "java": ">=21" }
+}
